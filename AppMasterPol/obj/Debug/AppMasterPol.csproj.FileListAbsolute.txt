@@ -1,0 +1,15 @@
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\bin\Debug\AppMasterPol.exe.config
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\bin\Debug\AppMasterPol.exe
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\bin\Debug\AppMasterPol.pdb
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.csproj.AssemblyReference.cache
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.Properties.Resources.resources
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.csproj.GenerateResource.cache
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.csproj.CoreCompileInputs.cache
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.exe
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.pdb
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.AuthorizationPage.resources
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.AdminForm.resources
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.SupplierForm.resources
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.PartnersForm.resources
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.ManagerForm.resources
+C:\Users\daram\source\repos\AppMasterPol\AppMasterPol\obj\Debug\AppMasterPol.PartnerEditForm.resources
